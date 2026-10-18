@@ -3,8 +3,47 @@
 # 📡 SDRCC — SDR Control Center
 
 **Listen · Decode · Analyze · Share**
+## 📡 Welcome to SDRCC — Your Flexible SDR Ground Station
 
-Welcome aboard! This wiki helps you install SDRCC, connect your receivers and get from a quiet dashboard to ships, aircraft, radio traffic and satellite reception.
+**🚢 Ships · ✈️ Aircraft · 🛰️ Satellites · 📻 Radio**
+
+*One control center. Multiple receivers. A whole world of radio signals.*
+
+What started as an experiment with a couple of RTL-SDR receivers has grown into **SDRCC — SDR Control Center**, an open-source ground station that brings radio reception, maritime traffic, aircraft tracking and satellite missions together in one dashboard.
+
+Ever wondered which ship you're hearing on marine VHF? Or wanted to receive satellite images while keeping an eye on aircraft and vessels around you?
+
+That's exactly what SDRCC is built for!
+
+### 🌍 What can SDRCC do?
+
+- **🚢 Marine Traffic — AIS meets ATIS:** Track vessels on a live AIS map, listen to marine VHF communications, decode ATIS identities and match validated transmissions with AIS vessel information. Where available, discover the possible transmitting vessel, including its photograph and photographer credits. Replay or save recent transmissions.
+
+- **✈️ Air Traffic — ADS-B and Airband:** Follow aircraft, monitor aviation radio channels and bring aircraft tracking and voice reception together.
+
+- **🛰️ Satellite Missions:** Plan satellite passes, automate compatible reception missions, receive METEOR weather satellite imagery and work with ISS voice and SSTV missions. SDRCC takes care of mission scheduling and receiver allocation.
+
+- **📻 Radio Receiver:** Tune frequencies from your browser, listen to live audio and explore the spectrum and waterfall. Adjustable gain, squelch, filters and reception modes give you control over the signals.
+
+- **🧠 Flexible Receiver Management:** Share multiple RTL-SDR receivers between different services. SDRCC manages reservations, temporary handovers and restoration, so you don't have to juggle USB receivers manually.
+
+- **📱 SDRCC Android:** Take your station with you! Access mobile-friendly views, live maritime traffic, AIS maps, available map overlays and selected station controls.
+
+### ⚓ Built for curious radio enthusiasts
+
+SDRCC connects established open-source SDR tools rather than reinventing everything. Optional AIS-Catcher integrations can also add Rotterdam Rijnmond VTS sectors, tide information, water levels and wind data.
+
+You remain in control of your own receivers, antennas and Linux-based station. No cloud service is required for the core system.
+
+Whether you're following ships on the Nieuwe Waterweg, listening to air traffic or waiting for the next weather satellite pass, **SDRCC brings it all together**.
+
+### 📖 Explore the Wiki
+
+New to SDRCC? Start with installation and receiver configuration. Already running your station? Explore Marine Traffic, radio reception, satellite missions and the mobile app.
+
+This Wiki guides you through setting up, understanding and enjoying your own flexible ground station.
+
+**Welcome aboard — and happy listening! 📡🚢🛰️**
 
 ## 🧭 Start here
 
