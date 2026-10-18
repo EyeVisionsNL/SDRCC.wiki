@@ -15,6 +15,22 @@ Ever wondered which ship you're hearing on marine VHF? Or wanted to receive sate
 
 That's exactly what SDRCC is built for!
 
+### 🚢 Already have AIS? Give that spare SDR something to do!
+
+You may already have **AIS-catcher** running, with a second RTL-SDR available. Or perhaps you mainly want ship tracking and marine radio, without aircraft tracking, satellite missions or the complete SDRCC ground station.
+
+**[AIS-ATIS Bridge](https://github.com/EyeVisionsNL/AIS-ATIS-Bridge)** is a separate, lightweight marine-focused project that works alongside an existing AIS-catcher setup. It keeps AIS reception running on its current receiver and uses a second SDR for marine VHF and ATIS decoding — no full SDRCC installation required.
+
+- Keep your current AIS-catcher setup.
+- Use a spare RTL-SDR to listen to or scan selected marine channels and decode validated ATIS identities.
+- Compare ATIS with live AIS vessel data to show the possible speaker.
+- Use live browser audio, Smart Gain and replay for up to four recent transmissions.
+
+**Choose AIS-ATIS Bridge** when you mainly want to identify ships heard on marine VHF. **Choose SDRCC** when you want radio, AIS, aircraft and satellite reception in one control center.
+
+➡️ **[Explore AIS-ATIS Bridge — features and installation](https://github.com/EyeVisionsNL/AIS-ATIS-Bridge)**
+
+
 ### 🌍 What can SDRCC do?
 
 - **🚢 Marine Traffic — AIS meets ATIS:** Track vessels on a live AIS map, listen to marine VHF communications, decode ATIS identities and match validated transmissions with AIS vessel information. Where available, discover the possible transmitting vessel, including its photograph and photographer credits. Replay or save recent transmissions.
